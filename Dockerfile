@@ -1,4 +1,4 @@
-FROM node:24-bookworm-slim
+FROM node:24.24.0-alpine3.25
 
 RUN npm install -g npm@9.1.3
 
