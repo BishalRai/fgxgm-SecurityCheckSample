@@ -1,5 +1,7 @@
 FROM node:24.24.0-alpine3.25
 
+RUN apk upgrade --no-cache
+
 RUN npm install -g npm@9.1.3
 
 ADD package.json .
